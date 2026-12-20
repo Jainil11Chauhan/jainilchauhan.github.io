@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jainil Chauhan — Information Technology student exploring SAP, global business, sustainability, technology and wildlife conservation.">
+  <meta name="theme-color" content="#626b3d">
+  <title>Jainil Chauhan | Technology, Business & Nature</title>
+  <style>
+    :root{
+      --olive:#626b3d; --olive-dark:#343b27; --olive-light:#87906a;
+      --wood:#806044; --wood-dark:#5c422e; --paper:#e9e5d9;
+      --paper-light:#f5f2e9; --sand:#b7a88a; --ink:#282b20;
+      --muted:#6d6b5e; --line:rgba(52,59,39,.18); --white:#fffdf7;
+      --serif:Georgia,"Times New Roman",serif;
+      --sans:Arial,Helvetica,sans-serif;
+      --shadow:0 18px 50px rgba(52,59,39,.09);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper-light);color:var(--ink);font-family:var(--sans);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .topline{height:5px;background:linear-gradient(90deg,var(--olive) 0 58%,var(--wood) 58% 100%)}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(245,242,233,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:max-content}
+    .monogram{width:42px;height:42px;border:1px solid var(--wood);display:grid;place-items:center;color:var(--wood);font:20px var(--serif);letter-spacing:-2px}
+    .brand strong{display:block;font:17px var(--serif);letter-spacing:.04em}
+    .brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+    nav{display:flex;align-items:center;gap:20px}
+    nav a{font-size:11px;color:#555747;letter-spacing:.04em;transition:color .2s}
+    nav a:hover{color:var(--wood)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 11px;color:var(--olive-dark)}
+    .hero{background:var(--olive-dark);color:var(--paper);position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(233,229,217,.13);border-radius:50%;pointer-events:none}
+    .hero:before{width:520px;height:520px;right:-150px;top:-230px}
+    .hero:after{width:360px;height:360px;right:-70px;top:-150px}
+    .hero-inner{position:relative;z-index:1;padding:112px 0 105px;max-width:790px}
+    .eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.24em;color:var(--sand);font-weight:bold}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:clamp(48px,8vw,88px)/.99 var(--serif);font-weight:normal;letter-spacing:-.045em;margin:25px 0 22px}
+    h1 span{color:#c8b58e}
+    .hero-tag{font:clamp(18px,2.5vw,24px) var(--serif);color:var(--paper);margin-bottom:18px}
+    .hero-copy{max-width:610px;color:#d5d3c7;font-size:15px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid var(--sand);font-size:11px;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+    .btn.primary{background:var(--sand);color:var(--olive-dark)}
+    .btn:hover{transform:translateY(-2px);background:var(--wood);border-color:var(--wood);color:white}
+    .hero-foot{display:flex;gap:28px;flex-wrap:wrap;margin-top:65px;padding-top:20px;border-top:1px solid rgba(233,229,217,.2);color:#c9c9bb;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+    section{padding:86px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
+    .section-no{font:italic 15px var(--serif);color:var(--wood)}
+    h2{font:normal clamp(32px,4.4vw,48px)/1.1 var(--serif);letter-spacing:-.025em;color:var(--olive-dark);margin:10px 0 0}
+    .intro{max-width:700px;color:var(--muted);font-size:15px}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:start}
+    .about-copy p{color:#5f6053;font-size:15px}
+    .quote{padding:27px 28px;background:var(--paper);border-left:3px solid var(--wood);font:italic 22px/1.45 var(--serif);color:var(--olive-dark)}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+    .fact{padding:17px;background:var(--white);border:1px solid var(--line)}
+    .fact b{display:block;color:var(--olive);font:20px var(--serif)}
+    .fact span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+    .alt{background:var(--paper)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{padding:25px 23px;background:var(--white);border:1px solid var(--line);min-height:210px;transition:.25s}
+    .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--sand)}
+    .card-index{font:italic 14px var(--serif);color:var(--wood)}
+    .card h3{font:24px var(--serif);font-weight:normal;color:var(--olive-dark);margin:17px 0 9px}
+    .card p{font-size:13px;color:var(--muted);margin:0}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .tag{font-size:10px;padding:6px 10px;background:#e2e3d5;color:var(--olive-dark);border:1px solid rgba(98,107,61,.13)}
+    .wood-section{background:var(--wood-dark);color:var(--paper)}
+    .wood-section h2{color:var(--paper)}
+    .wood-section .intro{color:#ded1bf}
+    .wood-section .card{background:rgba(255,253,247,.07);border-color:rgba(255,253,247,.2)}
+    .wood-section .card h3{color:#f4eadb}
+    .wood-section .card p{color:#d8cbb9}
+    .wood-section .card-index{color:#d2b78e}
+    .wildlife-note{margin-top:22px;padding:18px 20px;border:1px solid rgba(255,253,247,.24);color:#e2d7c7;font-size:13px}
+    .project-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .project{padding:25px;background:var(--white);border:1px solid var(--line)}
+    .project h3{font:24px var(--serif);font-weight:normal;color:var(--olive-dark);margin:12px 0 8px}
+    .project p{font-size:13px;color:var(--muted);margin-bottom:0}
+    .credentials{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+    .credential{padding:19px 0;border-bottom:1px solid var(--line)}
+    .credential strong{display:block;font:19px var(--serif);font-weight:normal;color:var(--olive-dark)}
+    .credential span{font-size:12px;color:var(--muted)}
+    .contact{background:var(--olive-dark);color:var(--paper)}
+    .contact h2{color:var(--paper)}
+    .contact .intro{color:#d0d0c2}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;margin-top:28px;padding-top:25px;border-top:1px solid rgba(233,229,217,.22)}
+    .contact-box p{margin:0;color:#d0d0c2;font-size:13px}
+    .contact .btn{color:var(--paper)}
+    footer{background:#252b1e;color:#c7c6b7;padding:23px 0;font-size:10px;letter-spacing:.08em}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .backtop{color:#d2b78e}
+    @media(max-width:850px){nav{gap:12px}nav a{font-size:10px}.about-grid{gap:25px}}
+    @media(max-width:700px){
+      .wrap{width:min(100% - 32px,600px)}
+      .nav{min-height:68px}.menu-btn{display:block}
+      nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px;background:var(--paper-light);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}nav a{font-size:12px}
+      .hero-inner{padding:82px 0 70px}.hero-foot{margin-top:42px;gap:14px}
+      section{padding:64px 0}.section-head{display:block}
+      .about-grid,.project-list,.credentials{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .card{min-height:0}
+      .facts{grid-template-columns:1fr 1fr}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Jainil Chauhan home">
+        <span class="monogram">JC</span>
+        <span><strong>Jainil Chauhan</strong><small>Personal Portfolio</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu()">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">About Me</a><a href="#focus">Focus Areas</a><a href="#wildlife">Wildlife & Nature</a>
+        <a href="#projects">Projects</a><a href="#credentials">Certifications</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-inner">
+          <div class="eyebrow">Technology · Global Business · Sustainability · Wildlife</div>
+          <h1>Jainil<br><span>Chauhan.</span></h1>
+          <div class="hero-tag">Technology for Progress. Nature for Life.</div>
+          <p class="hero-copy">An Information Technology student interested in enterprise systems, international business, environmental sustainability and the natural world. Building knowledge and practical skills for a career with a global perspective.</p>
+          <div class="actions">
+            <a class="btn primary" href="#about">Discover my profile</a>
+            <a class="btn" href="#contact">Connect with me</a>
+          </div>
+          <div class="hero-foot"><span>Based in Gujarat, India</span><span>B.Tech IT · Expected 2027</span><span>Curious by nature</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-no">01 / About</div><h2>About Me</h2></div>
+          <p class="intro">A developing professional profile shaped by technology, business thinking and an appreciation for the environment.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I am Jainil Chauhan, a final-year B.Tech Information Technology student at Silver Oak University in Ahmedabad, Gujarat, India, with expected graduation in 2027.</p>
+            <p>My interests bring together enterprise technology and real-world operations. I am exploring SAP, especially Global Trade Services (GTS) and Environment, Health & Safety (EHS), alongside global supply chains, international trade and sustainable business practices.</p>
+            <p>Beyond technology and business, I enjoy learning about animals, wildlife, biodiversity and conservation. I believe progress should create value while respecting the natural world.</p>
+            <div class="tags"><span class="tag">Learning mindset</span><span class="tag">Global outlook</span><span class="tag">Sustainability</span><span class="tag">Wildlife interest</span></div>
+          </div>
+          <aside>
+            <div class="quote">“Build systems that move business forward — and help protect the world we share.”</div>
+            <div class="facts">
+              <div class="fact"><b>2027</b><span>Expected graduation</span></div>
+              <div class="fact"><b>IT</b><span>Bachelor's degree</span></div>
+              <div class="fact"><b>India</b><span>Home base</span></div>
+              <div class="fact"><b>Global</b><span>Career outlook</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="focus">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-no">02 / Interests</div><h2>Areas of Focus</h2></div>
+          <p class="intro">The fields I am learning about and would like to develop further.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-index">01</div><h3>SAP & Enterprise Technology</h3><p>Exploring how enterprise systems support business operations, compliance, maintenance and sustainability.</p><div class="tags"><span class="tag">SAP GTS</span><span class="tag">SAP EHS</span><span class="tag">Enterprise systems</span></div></article>
+          <article class="card"><div class="card-index">02</div><h3>Global Business & Trade</h3><p>Interested in international trade, customs processes, procurement, logistics and connected supply chains.</p><div class="tags"><span class="tag">Global trade</span><span class="tag">Supply chain</span><span class="tag">Logistics</span></div></article>
+          <article class="card"><div class="card-index">03</div><h3>Technology & Analytics</h3><p>Using data and digital tools to understand practical problems and communicate useful insights.</p><div class="tags"><span class="tag">Excel</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Python</span></div></article>
+          <article class="card"><div class="card-index">04</div><h3>Environmental Sustainability</h3><p>Learning about environmental monitoring, green technology and more responsible business operations.</p><div class="tags"><span class="tag">Green skills</span><span class="tag">Environmental data</span></div></article>
+          <article class="card"><div class="card-index">05</div><h3>Operations & Industry</h3><p>Interested in the connection between factory operations, people, processes and enterprise systems.</p><div class="tags"><span class="tag">Factory operations</span><span class="tag">SAP processes</span></div></article>
+          <article class="card"><div class="card-index">06</div><h3>Wildlife & Nature</h3><p>Personal interest in animals, natural habitats, biodiversity, wildlife photography and conservation awareness.</p><div class="tags"><span class="tag">Animals</span><span class="tag">Biodiversity</span><span class="tag">Conservation</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wood-section" id="wildlife">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-no">03 / Beyond work</div><h2>Wildlife & Nature</h2></div>
+          <p class="intro">A personal interest in the extraordinary diversity of life and the importance of protecting natural habitats.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-index">01 / Explore</div><h3>Animals & Species</h3><p>Discovering animal behaviour, species diversity and the remarkable adaptations found in nature.</p></article>
+          <article class="card"><div class="card-index">02 / Observe</div><h3>Wildlife Photography</h3><p>A space for future wildlife and nature photographs, field observations and visual stories.</p></article>
+          <article class="card"><div class="card-index">03 / Protect</div><h3>Conservation Awareness</h3><p>Learning about endangered species, habitat protection, biodiversity and conservation initiatives.</p></article>
+        </div>
+        <div class="wildlife-note">This section reflects personal interests and learning. It does not imply professional wildlife research or conservation credentials.</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-no">04 / Selected work</div><h2>Projects & Experience</h2></div>
+          <p class="intro">A selection of learning projects and practical exposure. Project descriptions can be expanded with links, screenshots and outcomes.</p>
+        </div>
+        <div class="project-list">
+          <article class="project"><div class="section-no">Project 01</div><h3>Airo AI & EcoGuard</h3><p>Green-skills and AI internship project focused on air-quality monitoring, environmental awareness and data-led insights.</p><div class="tags"><span class="tag">Green skills</span><span class="tag">AI</span><span class="tag">Air quality</span></div></article>
+          <article class="project"><div class="section-no">Project 02</div><h3>Data Analytics & Visualization</h3><p>Developing analytical and visualization skills through learning simulations, coursework and data-focused projects.</p><div class="tags"><span class="tag">Data analysis</span><span class="tag">Power BI</span><span class="tag">Excel</span></div></article>
+          <article class="project"><div class="section-no">Experience 01</div><h3>Infosys Data Visualization Internship</h3><p>Internship learning experience focused on data visualization and communicating information clearly.</p></article>
+          <article class="project"><div class="section-no">Experience 02</div><h3>Remote Sensing & GIS Learning</h3><p>Training in remote sensing, GIS and GNSS, including practical exposure to ArcGIS and QGIS.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="credentials">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-no">05 / Learning</div><h2>Certifications & Learning</h2></div>
+          <p class="intro">Selected courses, simulations and learning experiences.</p>
+        </div>
+        <div class="credentials">
+          <div class="credential"><strong>Deloitte Australia</strong><span>Data Analytics Job Simulation · Forage · 2025</span></div>
+          <div class="credential"><strong>Tata</strong><span>GenAI Powered Data Analytics Simulation · Forage · 2025</span></div>
+          <div class="credential"><strong>Cisco</strong><span>Python Essentials 1 · 2025</span></div>
+          <div class="credential"><strong>Cisco</strong><span>Data Analytics Essentials · 2024</span></div>
+          <div class="credential"><strong>Edunet Foundation</strong><span>Green Skills & AI Internship · 2024–25</span></div>
+          <div class="credential"><strong>IIRS / ISRO</strong><span>Remote Sensing, GIS & GNSS learning · 2026</span></div>
+          <div class="credential"><strong>Snowflake</strong><span>Accelerate – Asia Pacific Program · 2026</span></div>
+          <div class="credential"><strong>BCG</strong><span>Sustainable / Climate Virtual Experience</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-no">06 / Contact</div>
+        <h2>Let's connect.</h2>
+        <p class="intro">Open to learning opportunities, internships, professional connections and conversations around technology, global business and sustainability.</p>
+        <div class="contact-box">
+          <p>Jainil Chauhan · Gujarat, India</p>
+          <div class="actions" style="margin:0">
+            <a class="btn primary" href="https://www.linkedin.com/in/jainil-chauhan-5a2885300/" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a>
+            <a class="btn" href="mailto:">Add email address</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> Jainil Chauhan. All rights reserved.</span><a class="backtop" href="#home">Back to top ↑</a></div></footer>
+  <script>
+    function toggleMenu(){
+      const nav=document.getElementById('site-nav');
+      const btn=document.querySelector('.menu-btn');
+      const open=nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));
+    }
+    document.querySelectorAll('#site-nav a').forEach(a=>a.addEventListener('click',()=>{
+      document.getElementById('site-nav').classList.remove('open');
+      document.querySelector('.menu-btn').setAttribute('aria-expanded','false');
+    }));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
